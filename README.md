@@ -1,4 +1,4 @@
-# Itsha
+# Itsha Workspace
 
 Work with your Itsha Spaces and apps from a conversation with Claude.
 
@@ -6,12 +6,12 @@ Itsha is a life workspace: Spaces (boards) that hold your apps, such as to-do li
 
 ## Install
 
-In Claude, open Customize, then Plugins, find Itsha and add it. Open the plugin's Connectors tab, connect Itsha and sign in with your Itsha account.
+In Claude, open Customize, then Plugins, find Itsha Workspace and add it. Open the plugin's Connectors tab, connect Itsha and sign in with your Itsha account.
 
 In Claude Code:
 
 ```
-/plugin install itsha --marketplace vishnuc/itsha-claude-plugin
+/plugin install itsha-workspace --marketplace vishnuc/itsha-claude-plugin
 ```
 
 Then run `/mcp`, choose itsha and sign in with your Itsha account.
@@ -54,4 +54,4 @@ A free Itsha account is all you need; Itsha Plus adds more Spaces and apps.
 
 Setup guide: https://itsha.com/mcp/docs. Support: https://itsha.com/support.
 
-Itsha's app code is open source (AGPL-3.0) at https://github.com/vishnuc/itsha. This plugin is MIT.
+Itsha's app code is open source (AGPL-3.0) at https://github.com/vishnuc/itsha. This plugin is MIT, published by VWEB TECHNOLOGIES LLP, which operates Itsha.

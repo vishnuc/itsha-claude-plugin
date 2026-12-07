@@ -1,13 +1,13 @@
 {
-  "name": "itsha",
+  "name": "itsha-workspace",
   "description": "The Itsha plugin for Claude: the Itsha connector plus skills for lists and documents.",
   "owner": {
-    "name": "Itsha",
+    "name": "VWEB TECHNOLOGIES LLP",
     "url": "https://itsha.com"
   },
   "plugins": [
     {
-      "name": "itsha",
+      "name": "itsha-workspace",
       "source": "./",
       "description": "Work with your Itsha Spaces and apps from a conversation with Claude: read your lists, notes, reminders, planners, trackers, documents and flowcharts, add and change rows, and create new ones."
     }

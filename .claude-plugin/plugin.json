@@ -1,11 +1,11 @@
 {
-  "name": "itsha",
-  "displayName": "Itsha",
+  "name": "itsha-workspace",
+  "displayName": "Itsha Workspace",
   "version": "1.0.0",
   "description": "Work with your Itsha Spaces and apps from a conversation with Claude: read your lists, notes, reminders, planners, trackers, documents and flowcharts, add and change rows, and create new ones.",
   "author": {
-    "name": "Itsha",
-    "url": "https://itsha.com"
+    "name": "VWEB TECHNOLOGIES LLP",
+    "url": "https://itsha.com/legal/terms"
   },
   "homepage": "https://itsha.com/mcp/docs",
   "license": "MIT",
@@ -16,7 +16,7 @@
     "planner",
     "productivity"
   ],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://itsha.com/mcp/docs",
   "supportUrl": "https://itsha.com/support",
   "privacyPolicyUrl": "https://itsha.com/legal/privacy",
