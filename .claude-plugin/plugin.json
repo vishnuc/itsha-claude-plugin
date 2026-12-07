@@ -1,0 +1,24 @@
+{
+  "name": "itsha",
+  "displayName": "Itsha",
+  "version": "1.0.0",
+  "description": "Work with your Itsha Spaces and apps from a conversation with Claude: read your lists, notes, reminders, planners, trackers, documents and flowcharts, add and change rows, and create new ones.",
+  "author": {
+    "name": "Itsha",
+    "url": "https://itsha.com"
+  },
+  "homepage": "https://itsha.com/mcp/docs",
+  "license": "MIT",
+  "keywords": [
+    "lists",
+    "notes",
+    "reminders",
+    "planner",
+    "productivity"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://itsha.com/mcp/docs",
+  "supportUrl": "https://itsha.com/support",
+  "privacyPolicyUrl": "https://itsha.com/legal/privacy",
+  "termsOfServiceUrl": "https://itsha.com/legal/terms"
+}
