@@ -4,13 +4,9 @@ Work with your Itsha Spaces and apps from a conversation with Claude.
 
 Itsha is a life workspace: Spaces (boards) that hold your apps, such as to-do lists, grocery lists, reminders, planners, trackers, notes, timers, documents and flowcharts. This plugin connects Claude to your Itsha account and adds two skills that teach Claude how to use it well.
 
-## Install
+## Getting started
 
 In Claude, open Customize, then Plugins, find Itsha Workspace and add it. Open the plugin's Connectors tab, connect Itsha and sign in with your Itsha account.
-
-Install it from the plugin directory in Claude Code or Claude Cowork.
-
-Then run `/mcp`, choose itsha and sign in with your Itsha account.
 
 ## What you can ask for
 
@@ -24,17 +20,17 @@ Then run `/mcp`, choose itsha and sign in with your Itsha account.
 
 ## What is in the plugin
 
-- **The Itsha connector** (`.mcp.json`): the Itsha MCP server. You sign in with your Itsha account and press Allow. No API key is used.
+- **The Itsha connector**: you sign in with your Itsha account and press Allow.
 - **itsha-lists** (skill): reading lists, reminders, planners, trackers and notes; adding rows, ticking them off and changing them; making a new list.
 - **itsha-documents** (skill): creating and editing documents such as invoices, resumes and agendas, and drawing flowcharts.
 
-The plugin has no scripts, hooks or local programs. It is Markdown and JSON only.
+The plugin is Markdown and JSON only.
 
 ## What Claude can and cannot do
 
 Claude can read your Spaces, your apps and their rows, add rows, tick them off, change them, and create new Spaces, apps, documents and flowcharts.
 
-Claude can also plan posts on Itsha's Social Media Scheduler and Content Scheduler (you approve each network or website in Itsha before anything is published), and, if you have linked your own computers with the Itsha command-line app, start and follow Claude Code or Codex sessions in projects you trusted. Interrupting a session or answering its approval prompt needs your confirmation.
+Claude can also plan posts on Itsha's Social Media Scheduler and Content Scheduler (you approve each network or website in Itsha before anything is published), and check on and send instructions to coding sessions on computers you have linked to Itsha, in projects you trusted. Stopping a session or answering its approval prompt needs your confirmation.
 
 Claude can remove rows, panels, apps, templates, flowcharts and Spaces you own; it asks before every change, and a removal is permanent. Claude cannot read your Vault; Vault items stay encrypted.
 
