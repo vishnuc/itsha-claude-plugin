@@ -1,7 +1,7 @@
 {
   "name": "itsha-workspace",
   "displayName": "Itsha Workspace",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Work with your Itsha Spaces and apps from a conversation with Claude: read your lists, notes, reminders, planners, trackers, documents and flowcharts, add and change rows, and create new ones.",
   "author": {
     "name": "VWEB TECHNOLOGIES LLP",
