@@ -17,7 +17,7 @@ For an invoice, resume, cover letter, flyer, QR code or trip plan, the shortcut 
 
 1. Find it: `list_documents` (optionally with `kind`), then `read_document` with its `tool_id`, or with the exact `kind` and `name`. The result includes the current `revision`.
 2. Call `update_document` with that `revision` and a `patch` (a JSON merge patch: objects merge, arrays and plain values replace). `new_name` renames it.
-3. An array in a patch replaces the whole array, so send every existing entry plus the new one. Connected apps cannot shorten an array or clear a text field; if the person wants something removed, say that it is done in Itsha itself.
+3. An array in a patch replaces the whole array, so send every existing entry plus the new one. To remove an entry, send the array without it, after the person agrees.
 4. If the call answers that the revision is out of date, read the document again and reapply the change.
 
 ## Draw a flowchart
@@ -37,7 +37,7 @@ Pass `space_id` to put it on an existing Space. Without it, Itsha makes a new Sp
 
 ## Limits to respect
 
-- The tools create and change documents. They do not delete them, and they do not generate images.
+- The tools create and change documents; `remove_tool` deletes a whole document after the person agrees. They do not generate images.
 - Keep names under 40 characters, and use the name and id the tool returns.
 - If a write may have been sent twice, repeat it with the same `request_id` so it is applied once.
 

@@ -37,7 +37,7 @@ Call `create_tool` with `kind`, `name` and, when the person listed rows, `items`
 
 ## Limits to respect
 
-- These tools add and change. They do not delete. If the person asks to delete a row, a list or a Space, say that deleting is done in Itsha itself.
+- To delete, use `remove_items` for rows, `remove_tool` for a whole saved app, `remove_panel` to take an app off a Space and `remove_space` for a Space. Name exactly what will go and ask first: a removal is permanent.
 - A note can be added to with `fields.append`; do not try to rewrite or shorten one.
 - Vault items are encrypted and are never returned. Do not ask the person for passwords or other secrets.
 - If a read answers `result_too_large`, ask again with a lower `limit` or a narrower `kind` or `filter`.

@@ -34,7 +34,9 @@ The plugin has no scripts, hooks or local programs. It is Markdown and JSON only
 
 Claude can read your Spaces, your apps and their rows, add rows, tick them off, change them, and create new Spaces, apps, documents and flowcharts.
 
-Claude cannot delete your Spaces, apps, rows, pages or documents: deleting is done in Itsha itself. Claude cannot read your Vault; Vault items stay encrypted.
+Claude can also plan posts on Itsha's Social Media Scheduler and Content Scheduler (you approve each network or website in Itsha before anything is published), and, if you have linked your own computers with the Itsha command-line app, start and follow Claude Code or Codex sessions in projects you trusted. Interrupting a session or answering its approval prompt needs your confirmation.
+
+Claude can remove rows, panels, apps, templates, flowcharts and Spaces you own; it asks before every change, and a removal is permanent. Claude cannot read your Vault; Vault items stay encrypted.
 
 ## Data
 
