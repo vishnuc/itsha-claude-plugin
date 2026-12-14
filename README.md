@@ -34,7 +34,7 @@ Claude can also plan posts on Itsha's Social Media Scheduler and Content Schedul
 
 Claude can remove rows, panels, apps, templates, flowcharts and Spaces you own; it asks before every change, and a removal is permanent. Claude cannot read your Vault; Vault items stay encrypted.
 
-What the tools can change, in plain words: they add, edit and permanently delete your own Itsha data (rows, apps, templates, flowcharts and Spaces); they publish posts to the websites and social networks you have approved in Itsha; and they send text to, interrupt or end coding sessions on computers you have linked to Itsha. They cannot make payments or change who can access your account.
+What the tools can change, in plain words: they add, edit and permanently delete your own Itsha data (rows, apps, templates, flowcharts and Spaces); they publish posts to websites you have approved in Itsha and add social posts to your calendar; and they send text to, interrupt or end coding sessions on computers you have linked to Itsha. They cannot make payments or change who can access your account.
 
 ## Data
 
