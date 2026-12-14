@@ -38,7 +38,7 @@ Claude cannot delete your Spaces, apps, rows, pages or documents: deleting is do
 
 ## Data
 
-When Claude calls an Itsha tool, the arguments for that call (for example the list name and the text of a new task) are sent to your Itsha account, and Claude receives what the tool returns. The plugin sends nothing anywhere else and stores nothing itself. Itsha's privacy policy is at https://itsha.com/legal/privacy.
+When Claude calls an Itsha tool, the arguments for that call (for example the list name and the text of a new task) are sent to your Itsha account, and Claude receives what the tool returns. The plugin sends nothing anywhere else and stores nothing itself. Itsha's privacy policy is linked from this plugin's listing.
 
 You can see and disconnect connected apps in Itsha under Menu, MCP, Connected apps. Disconnecting leaves your saved data in place.
 
